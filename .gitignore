@@ -1,7 +1,14 @@
-﻿.venv/
+﻿# Sanal ortam klasorleri
+.venv/
 venv/
 env/
+
+# Python onbellek dosyalari
 __pycache__/
 *.pyc
+
+# Jupyter yedekleri
 .ipynb_checkpoints/
+
+# Gizli bilgiler
 .env
