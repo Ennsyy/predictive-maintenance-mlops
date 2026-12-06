@@ -22,3 +22,8 @@ mlruns/
 mlflow.db
 mlartifacts/
 mlruns/
+
+# MLflow dosyalari
+mlflow.db
+mlartifacts/
+mlruns/
